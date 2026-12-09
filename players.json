@@ -54,47 +54,6 @@
     ]
   },
   {
-    "id": "sun-fangxin",
-    "key": "sun",
-    "name": "Sun Fangxin",
-    "role": "Second Striker / RM / RB",
-    "group": "Forwards",
-    "dob": "2003-07-06",
-    "height": "165",
-    "weight": "60",
-    "foot": "Right",
-    "language": "Mandarin · Basic English",
-    "photo": "assets/sun-fangxin-photo.jpg",
-    "portrait": "assets/sun-fangxin-portrait.jpg",
-    "video": "https://youtu.be/43Rpf-Iski8",
-    "games": [
-      "https://youtu.be/qzSTjnOuU9o"
-    ],
-    "contract": "European move clause",
-    "contractDetail": "Her CV reports a clause permitting a free transfer upon receipt of a formal contract offer from a European club.",
-    "summary": "A versatile right-sided player combining attacking contribution with strong running output.",
-    "strengths": [
-      "Second striker, right midfield and right-back options",
-      "Strong running volume relative to squad and position references",
-      "Eight club goals in 2024 and six in 2025",
-      "Senior China international since 2024"
-    ],
-    "career": [
-      [
-        "2024",
-        "22 club appearances and eight goals. Senior China debut; two international appearances."
-      ],
-      [
-        "2025",
-        "26 club appearances and six goals. Three appearances for China."
-      ],
-      [
-        "2026",
-        "Nine club appearances and four appearances for China."
-      ]
-    ]
-  },
-  {
     "id": "li-ke",
     "key": "li",
     "name": "Li Ke",
@@ -139,6 +98,50 @@
         "Promoted to Shanghai Shengli’s first team in the top division."
       ]
     ]
+  },
+  {
+    "id": "yang-xi",
+    "key": "yang",
+    "name": "Yang Xi",
+    "group": "Defenders",
+    "role": "Left Back / Left Wing Back",
+    "dob": "2001-05-12",
+    "height": "168",
+    "weight": "60",
+    "foot": "Right",
+    "language": "Mandarin · Basic English",
+    "video": "https://youtu.be/e_eygNmUVJg",
+    "contract": "Contract ends 31 December 2026",
+    "summary": "An attacking left-back with stamina, speed and extensive coverage down the flank.",
+    "strengths": [
+      "Left-back in a back four and wing-back in a 3-5-2",
+      "Strong dribbling and attacking contribution from the left flank",
+      "Long-range shooting threat",
+      "Tireless running and extensive pitch coverage"
+    ],
+    "career": [
+      [
+        "2022",
+        "15 club appearances, 11 starts and one goal."
+      ],
+      [
+        "2023",
+        "24 club appearances, all starts."
+      ],
+      [
+        "2024",
+        "27 appearances, 26 starts and two goals. Chinese Women’s Championship winner."
+      ],
+      [
+        "2025 · through April",
+        "Seven appearances, six starts and one assist."
+      ],
+      [
+        "2024–25",
+        "Three national team call-ups and one appearance, as recorded in the supplied CV."
+      ]
+    ],
+    "photo": "assets/yang-xi-photo.jpg"
   },
   {
     "id": "yu-xingyue",
@@ -197,5 +200,170 @@
     "photo": "assets/song-lijuan-photo.jpg",
     "video": "https://v.youku.com/v_show/id_XNjU4MDAzMzU1Mg==.html?spm=a2hkn.playlist.myhome.d_1&playMode=pugv",
     "profile_page": null
+  },
+  {
+    "id": "sun-fangxin",
+    "key": "sun",
+    "name": "Sun Fangxin",
+    "role": "Second Striker / RM / RB",
+    "group": "Forwards",
+    "dob": "2003-07-06",
+    "height": "165",
+    "weight": "60",
+    "foot": "Right",
+    "language": "Mandarin · Basic English",
+    "photo": "assets/sun-fangxin-photo.jpg",
+    "portrait": "assets/sun-fangxin-portrait.jpg",
+    "video": "https://youtu.be/43Rpf-Iski8",
+    "games": [
+      "https://youtu.be/qzSTjnOuU9o"
+    ],
+    "contract": "European move clause",
+    "contractDetail": "Her CV reports a clause permitting a free transfer upon receipt of a formal contract offer from a European club.",
+    "summary": "A versatile right-sided player combining attacking contribution with strong running output.",
+    "strengths": [
+      "Second striker, right midfield and right-back options",
+      "Strong running volume relative to squad and position references",
+      "Eight club goals in 2024 and six in 2025",
+      "Senior China international since 2024"
+    ],
+    "career": [
+      [
+        "2024",
+        "22 club appearances and eight goals. Senior China debut; two international appearances."
+      ],
+      [
+        "2025",
+        "26 club appearances and six goals. Three appearances for China."
+      ],
+      [
+        "2026",
+        "Nine club appearances and four appearances for China."
+      ]
+    ]
+  },
+  {
+    "id": "jin-kun",
+    "key": "jin",
+    "name": "Jin Kun",
+    "group": "Forwards",
+    "role": "Forward / Winger",
+    "dob": "1999-10-04",
+    "height": "169",
+    "weight": "60",
+    "foot": "Right",
+    "language": "Mandarin · Basic English",
+    "video": "https://youtu.be/BCZePi_jUf0",
+    "contract": "Contract ends 31 December 2026",
+    "summary": "A quick, versatile forward who can play on either wing or through the centre.",
+    "strengths": [
+      "Explosive pace and quick changes of direction",
+      "Finishing and ball control with both feet",
+      "Forward and winger options across tactical systems",
+      "Strong sprinting ability and quick acceleration"
+    ],
+    "career": [
+      [
+        "2022",
+        "15 club appearances, 12 starts and five goals."
+      ],
+      [
+        "2023",
+        "23 appearances, 19 starts and seven goals."
+      ],
+      [
+        "2024",
+        "23 appearances, all starts, and five goals. Chinese Women’s Championship winner. Three senior China appearances and one goal against the Netherlands."
+      ],
+      [
+        "2025 · CV record",
+        "Two China appearances and one goal against Canada. Yongchuan International Tournament winner."
+      ]
+    ],
+    "photo": "assets/jin-kun-photo.jpg"
+  },
+  {
+    "id": "wurigumula",
+    "key": "wuri",
+    "name": "Wurigumula",
+    "group": "Forwards",
+    "role": "Centre Forward",
+    "dob": "1996-08-26",
+    "height": "170",
+    "weight": "65",
+    "foot": "Right",
+    "language": "Mandarin · Fluent English",
+    "video": "https://youtu.be/4aykWPsUqag",
+    "contract": "Contract runs until 2029",
+    "summary": "A strong, versatile forward with finishing ability, hold-up play and experience in the A-League.",
+    "strengths": [
+      "Clinical finishing and an aerial presence",
+      "Strong physical duels and hold-up play",
+      "Centre-forward, wide-forward and second-striker options",
+      "Pressing, tracking back and chance creation"
+    ],
+    "career": [
+      [
+        "2022",
+        "Changchun Dazhong: 14 appearances, 13 starts, nine goals and one assist."
+      ],
+      [
+        "2023",
+        "Changchun Dazhong: 14 appearances, 13 starts and four goals."
+      ],
+      [
+        "2023–24",
+        "Central Coast Mariners loan: 25 appearances, 21 starts, eight goals and two assists. Club Golden Boot and Fans’ Player of the Year."
+      ],
+      [
+        "2026",
+        "Joined Montpellier Women."
+      ]
+    ],
+    "photo": "assets/wurigumula-photo.jpg"
+  },
+  {
+    "id": "shao-ziqin",
+    "key": "shao",
+    "name": "Shao Ziqin",
+    "group": "Forwards",
+    "role": "Centre Forward",
+    "dob": "2003-02-24",
+    "height": "181",
+    "weight": "74.6",
+    "foot": "Right",
+    "language": "Mandarin · Basic English",
+    "video": "https://youtu.be/4SP4BGMqyMU",
+    "contract": "Benfica Women",
+    "summary": "A tall, energetic centre-forward combining physical presence, two-footed finishing and intelligent link-up play.",
+    "strengths": [
+      "Finishing with either foot and in the air",
+      "Height, speed and strong work rate",
+      "Drops deep to link play and create space",
+      "Effective in build-up play and counter-attacks"
+    ],
+    "career": [
+      [
+        "2022",
+        "Promoted to Jiangsu’s first team: 18 appearances, 16 starts and six goals."
+      ],
+      [
+        "2023",
+        "23 appearances, 22 starts, four goals and two assists."
+      ],
+      [
+        "2024",
+        "28 appearances, 21 starts and six goals. Chinese Women’s Championship winner."
+      ],
+      [
+        "2025 · through April",
+        "Seven club appearances, six starts and three goals. Senior China debut in February; hat-trick against Thailand at the Yongchuan Tournament."
+      ],
+      [
+        "2026",
+        "Joined Benfica Women."
+      ]
+    ],
+    "photo": "assets/shao-ziqin-photo.jpg"
   }
 ]
